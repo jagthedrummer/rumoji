@@ -2,6 +2,7 @@
 require "rumoji/version"
 require "rumoji/emoji"
 require 'stringio'
+require 'sorted_set'
 
 module Rumoji
   extend self
